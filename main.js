@@ -1,9 +1,9 @@
 // ─── TERMINAL TYPEWRITER ─────────────────────────────────────
 const terminalLines = [
   { id: 'tl-1', text: '$ cat about.json', cls: 'cmd', delay: 300 },
-  { id: 'tl-2', text: '{ name: "Arosha", interested in: "Full Stack + Game Dev + Database Systems" }', cls: 'out', delay: 900 },
+  { id: 'tl-2', text: '{ name: "Arosha", interested in: "Full Stack Software Engineering" }', cls: 'out', delay: 900 },
   { id: 'tl-3', text: '$ ls projects/', cls: 'cmd', delay: 1600 },
-  { id: 'tl-4', text: 'minigames/   skill-connect/   ceylon-medihub/', cls: 'out', delay: 2200 },
+  { id: 'tl-4', text: 'msop/   skillconnect/   ceylon-medihub/', cls: 'out', delay: 2200 },
   { id: 'tl-5', text: '[OK] All systems operational. Welcome.', cls: 'success', delay: 2900 },
 ];
 
@@ -257,11 +257,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const SECTIONS = {
       hero:      { id: 'hero',      label: 'Home / Hero',     keywords: ['home','top','hero','start','beginning','intro','welcome','back to top'] },
-      about:     { id: 'about',     label: 'About Arosha',    keywords: ['about','who','person','background','bio','profile','location','sri lanka','name','available','hire','opportunity','gpa'] },
-      skills:    { id: 'skills',    label: 'Skills',          keywords: ['skill','tech','technology','language','framework','stack','react','node','express','mern','spring','boot','graphql','android','kotlin','java','javascript','c++','sql','html','css','aws','docker','kubernetes','firebase','ci','cd','linux','mysql','mongodb','database','tool','git','postman','playwright','unreal','godot','game','cloud','mobile','web','devops','vercel','railway'] },
-      projects:  { id: 'projects',  label: 'Projects',        keywords: ['project','built','build','create','work','portfolio','minigame','skill connect','ceylon','medihub','healthcare','gaming','multiplayer','mern','distributed','microservice','team lead','godot','screenshot'] },
-      education: { id: 'education', label: 'Education',       keywords: ['education','study','university','college','degree','sliit','course','coursework','academic','certification','aws certified','certified','certificate','gpa','grade','bachelor','bsc','information technology'] },
-      currently: { id: 'currently', label: 'Current Focus',   keywords: ['current','now','learning','focus','active','status','queued','working on','unreal','algorithm','ai application'] },
+      about:     { id: 'about',     label: 'About Arosha',    keywords: ['about','who','person','background','bio','profile','location','sri lanka','name','available','hire','opportunity','internship'] },
+      skills:    { id: 'skills',    label: 'Skills',          keywords: ['skill','tech','technology','language','framework','stack','react','node','express','mern','spring','boot','kafka','android','kotlin','java','javascript','c++','sql','html','css','aws','docker','kubernetes','firebase','ci','cd','linux','mysql','postgresql','mongodb','database','tool','git','postman','playwright','unreal','godot','game','cloud','mobile','web','devops','maven','gradle','jira'] },
+      projects:  { id: 'projects',  label: 'Projects',        keywords: ['project','built','build','create','work','portfolio','msop','multi service','skillconnect','skill connect','ceylon','medihub','healthcare','gaming','game','mern','distributed','microservice','team contribution','team project','toxicbert','content moderation','reusable component','screenshot'] },
+      education: { id: 'education', label: 'Education',       keywords: ['education','study','university','college','degree','sliit','course','coursework','academic','certification','aws','certified','certificate','mongodb data modeling','grade','bachelor','bsc','information technology'] },
+      currently: { id: 'currently', label: 'Current Focus',   keywords: ['current','now','learning','focus','active','status','queued','working on','full stack','internship'] },
       contact:   { id: 'contact',   label: 'Contact',         keywords: ['contact','reach','email','message','linkedin','github','connect','hire','talk','touch','ping','social'] },
     };
 
@@ -280,12 +280,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const REPLIES = {
       hero:      () => 'Taking you to the top of the portfolio!',
-      about:     () => 'Arosha is a Full Stack + Game Developer from Sri Lanka, studying Software Engineering at SLIIT. He\'s available for opportunities!',
-      skills:    () => 'Arosha knows React, Node.js, Java, Kotlin, C++, AWS, Docker, Kubernetes, Unreal Engine, Godot, and more. Here\'s the full breakdown.',
-      projects:  () => 'Arosha has built MiniGames (multiplayer gaming), Skill Connect (Vercel + Railway), and Ceylon MediHub (distributed healthcare). Scrolling to projects!',
-      education: () => 'Arosha is studying BSc. IT in Software Engineering at SLIIT (2023–2027, GPA 2.9/4.0) and holds an AWS Cloud Practitioner certification.',
-      currently: () => 'Right now Arosha is actively working on Unreal Engine, Android with Kotlin, and AWS cloud architecture.',
-      contact:   () => 'You can reach Arosha on LinkedIn or GitHub. Heading to the contact section!',
+      about:     () => 'Arosha is a Software Engineering undergraduate at SLIIT with full stack and distributed systems experience, seeking an internship.',
+      skills:    () => 'Arosha works with React, Node.js, Express, Spring Boot, Java, JavaScript, SQL, PostgreSQL, MongoDB, Docker and Kubernetes. Game development is also part of his skill set.',
+      projects:  () => "Arosha's projects include MSOP, a full stack file-processing platform, SkillConnect, where he built reusable reviews and content moderation, and Ceylon MediHub, where he developed telemedicine and appointment features.",
+      education: () => 'Arosha is studying for a BSc in Information Technology, specializing in Software Engineering, at SLIIT (expected 2027). Certifications: AWS Cloud Quest: Cloud Practitioner and MongoDB Data Modeling Path.',
+      currently: () => "Arosha's current focus is full stack application development, REST APIs, database integration and distributed systems.",
+      contact:   () => 'Arosha is seeking software engineering internships. Contact him by email, LinkedIn or GitHub.',
       unknown:   () => 'I\'m not sure which section covers that — try asking about his projects, skills, education, or how to contact him!',
     };
 
@@ -418,7 +418,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       try {
         const systemPrompt = `You are a navigation assistant for Arosha's developer portfolio website.
-The page has exactly these sections: hero (top/home), about (bio, location, status, GPA), skills (React, Node.js, Java, Kotlin, C++, MERN, Android, AWS, Docker, Kubernetes, Firebase, Unreal Engine, Godot, MySQL, MongoDB, Git, Spring Boot, GraphQL, Vercel, Railway, Playwright, Postman), projects (MiniGames multiplayer MERN+Godot platform, Skill Connect MERN+Vercel+Railway+Playwright+Postman, Ceylon MediHub MERN+Docker+Kubernetes+Playwright+Postman distributed healthcare system with screenshot gallery), education (SLIIT, BSc IT Software Engineering, GPA 2.9, AWS Certified Cloud Practitioner), currently (active: Unreal Engine dev, Android Kotlin, AWS cloud; queued: AI apps, Algorithm design), contact (LinkedIn, GitHub).
+The page has exactly these sections: hero (top/home), about (bio, location, internship availability), skills (React, Node.js, Express, Spring Boot, Java, Kotlin, JavaScript, C++, SQL, PostgreSQL, MongoDB, MySQL, Docker, Kubernetes, AWS, Firebase, Apache Kafka, game development), projects (MSOP file-processing platform built with React, Spring Boot, PostgreSQL, Python workers, SeaweedFS and Docker/Kubernetes; SkillConnect team project with reusable review component and Hugging Face ToxicBERT moderation; Ceylon MediHub team project with Jitsi telemedicine and appointment reservations, Docker and Kubernetes), education (SLIIT, BSc IT specializing in Software Engineering, expected 2027; AWS Cloud Quest: Cloud Practitioner 2025; MongoDB Data Modeling Path 2026), currently (full stack development, APIs, databases, distributed systems), contact (email, LinkedIn, GitHub).
 
 Given the user's question, respond ONLY with a valid JSON object — no extra text, no markdown fences:
 {"section":"<one of: hero|about|skills|projects|education|currently|contact|unknown>","reply":"<friendly one-sentence reply, 10-20 words, specific to what was asked>"}
